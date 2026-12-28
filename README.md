@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Origin:** forked from [LLM-basedLegalCompliance/Food-Safety](https://github.com/LLM-basedLegalCompliance/Food-Safety) on December 28, 2026, at 18:49:02 EST (23:49:02 UTC), at commit [`ae9234b`](https://github.com/LLM-basedLegalCompliance/Food-Safety/commit/ae9234b1e79c).
+>
+> **Paper:** Shabnam Hassani, Mehrdad Sabetzadeh, Daniel Amyot. "An Empirical Study on LLM-Based Classification of Requirements-Related Provisions in Food-Safety Regulations". Empirical Software Engineering (EMSE) 30(3): 72, 2025.
+
 # Replication Package for EMSE2024: Classifying Requirements-related Provisions in Food-safety Regulations: An LLM-based Approach
 
 
